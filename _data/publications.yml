@@ -6,6 +6,13 @@
 - group: "First author"
   items:
     - year: 2026
+      authors: "<strong>Córdova Rosado, R.</strong>"
+      title: "What Science Owes Itself"
+      venue: "arXiv e-prints"
+      volume: ""
+      doi: ""
+      arxiv: "2612.29518"
+    - year: 2026
       authors: "<strong>Córdova Rosado, R.</strong>, Goulding, A., Greene, J., et al."
       title: "Cross-correlation of Luminous Red Galaxies with ML-selected Active Galactic Nuclei in HSC-SSP. III. HOD Parameters for Type I and Type II Quasars"
       venue: "The Astrophysical Journal"
@@ -123,11 +130,6 @@
 
 - group: "Public-Facing Writing"
   items:
-    - year: 2026
-      title: "What Science Owes Itself"
-      venue: "arXiv e-prints"
-      url: ""
-      arxiv: "2612.29518"
     - year: 2023
       title: "Huye Luna, Luna, Luna"
       venue: "El Nuevo Día"
