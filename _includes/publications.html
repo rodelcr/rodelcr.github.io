@@ -1,0 +1,23 @@
+<!-- _includes/publications.html: list from _data/publications.yml -->
+<section class="publications" id="publications">
+  <h2>Publications</h2>
+  {%- for section in site.data.publications %}
+  <h3>{{ section.group }}</h3>
+  <ul>
+    {%- for p in section.items %}
+    {%- if p.doi and p.doi != "" -%}{%- assign link = "https://doi.org/" | append: p.doi -%}
+    {%- elsif p.url and p.url != "" -%}{%- assign link = p.url -%}
+    {%- elsif p.arxiv and p.arxiv != "" -%}{%- assign link = "https://arxiv.org/abs/" | append: p.arxiv -%}
+    {%- else -%}{%- assign link = "" -%}{%- endif %}
+    <li>
+      <span class="pub-year">{{ p.year }}</span>
+      <div>
+        <div class="pub-title">{% if link != "" %}<a href="{{ link }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</div>
+        {%- if p.authors %}<div class="pub-authors">{{ p.authors }}</div>{% endif %}
+        <div class="pub-venue"><em>{{ p.venue | escape }}</em>{% if p.volume and p.volume != "" %} {{ p.volume }}{% endif %}{% if p.arxiv and p.arxiv != "" %} · <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</div>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+</section>

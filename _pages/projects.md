@@ -58,3 +58,5 @@ Below are some of the main topics I have worked on so far, a full list of public
   {%- endif -%}
 {%- endif -%}
 </div>
+
+{% include publications.html %}

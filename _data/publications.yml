@@ -1,0 +1,160 @@
+# Publications shown on /research/ (rendered by _includes/publications.html).
+# Plain data because jekyll-scholar does not run on GitHub Pages (safe mode).
+# Titles, volumes and DOIs checked against Crossref/arXiv 2026-12-21.
+# Newest first within each group. Empty fields are skipped.
+
+- group: "First author"
+  items:
+    - year: 2026
+      authors: "<strong>Córdova Rosado, R.</strong>, Goulding, A., Greene, J., et al."
+      title: "Cross-correlation of Luminous Red Galaxies with ML-selected Active Galactic Nuclei in HSC-SSP. III. HOD Parameters for Type I and Type II Quasars"
+      venue: "The Astrophysical Journal"
+      volume: "1000, 32"
+      doi: "10.3847/1538-4357/ae4230"
+      arxiv: "2510.11780"
+    - year: 2025
+      authors: "<strong>Córdova Rosado, R.</strong>, Goulding, A., Greene, J., et al."
+      title: "Cross-correlation of Luminous Red Galaxies with ML-selected Active Galactic Nuclei in HSC-SSP. II. AGN Classification and Clustering with DESI Spectroscopy"
+      venue: "The Astrophysical Journal"
+      volume: "995, 227"
+      doi: "10.3847/1538-4357/ae182e"
+      arxiv: "2410.24020"
+    - year: 2024
+      authors: "<strong>Córdova Rosado, R.</strong>, Goulding, A., Greene, J., et al."
+      title: "Cross-correlation of Luminous Red Galaxies with Machine Learning Selected Active Galactic Nuclei in HSC-SSP: Unobscured AGN Residing in More Massive Halos"
+      venue: "The Astrophysical Journal"
+      volume: "977, 158"
+      doi: "10.3847/1538-4357/ad8342"
+      arxiv: "2409.08314"
+    - year: 2024
+      authors: "<strong>Córdova Rosado, R.</strong>, Hensley, B., Clark, S., Duivenvoorden, A., et al."
+      title: "The Atacama Cosmology Telescope: Galactic Dust Structure and the Cosmic PAH Background in Cross-correlation with WISE"
+      venue: "The Astrophysical Journal"
+      volume: "960, 96"
+      doi: "10.3847/1538-4357/ad05cd"
+      arxiv: "2307.06352"
+    - year: ""
+      authors: "<strong>Córdova Rosado, R.</strong>, Santini, L. M."
+      title: "The Solstitial Axis: Solar Alignments in Ancient Mesoamerica"
+      venue: "Submitted to The Native American and Indigenous Studies Journal"
+      volume: ""
+      doi: ""
+      arxiv: ""
+
+- group: "Collaborations"
+  items:
+    - year: 2026
+      authors: "Gottemoller, W., Sahu, N., <strong>Córdova Rosado, R.</strong>, Iwamoto, L., Watson, C., Tran, K.V., et al."
+      title: "Most Strong Lensing Deflectors in the AGEL Survey Are in Group and Cluster Environments"
+      venue: "The Astronomical Journal"
+      volume: "171, 218"
+      doi: "10.3847/1538-3881/ae4480"
+      arxiv: ""
+    - year: 2025
+      authors: "Naess, S., <strong>et al.</strong>"
+      title: "The Atacama Cosmology Telescope: DR6 maps"
+      venue: "Journal of Cosmology and Astroparticle Physics"
+      volume: "2025 (11), 061"
+      doi: "10.1088/1475-7516/2025/11/061"
+      arxiv: "2503.14451"
+    - year: 2025
+      authors: "Danieli, S., <strong>et al.</strong>"
+      title: "First Data Release of the Merian Survey: A Wide-field Imaging Survey of Dwarf Galaxies at z ∼ 0.06–0.10"
+      venue: "The Astrophysical Journal"
+      volume: "993, 110"
+      doi: "10.3847/1538-4357/ae003e"
+      arxiv: "2410.01884"
+    - year: 2024
+      authors: "Luo, Y., <strong>et al.</strong>"
+      title: "The Merian survey: design, construction, and characterization of a filter set optimized to find dwarf galaxies and measure their dark matter halo properties with weak lensing"
+      venue: "Monthly Notices of the Royal Astronomical Society"
+      volume: "530, 4988"
+      doi: "10.1093/mnras/stae925"
+      arxiv: "2305.19310"
+    - year: 2024
+      authors: "Coulton, W., <strong>et al.</strong>"
+      title: "Atacama Cosmology Telescope: High-resolution component-separated maps across one third of the sky"
+      venue: "Physical Review D"
+      volume: "109, 063530"
+      doi: "10.1103/PhysRevD.109.063530"
+      arxiv: "2307.01258"
+    - year: 2024
+      authors: "Madhavacheril, M. S., <strong>et al.</strong>"
+      title: "The Atacama Cosmology Telescope: DR6 Gravitational Lensing Map and Cosmological Parameters"
+      venue: "The Astrophysical Journal"
+      volume: "962, 113"
+      doi: "10.3847/1538-4357/acff5f"
+      arxiv: "2304.05203"
+    - year: 2024
+      authors: "Qu, F. J., <strong>et al.</strong>"
+      title: "The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and Its Implications for Structure Growth"
+      venue: "The Astrophysical Journal"
+      volume: "962, 112"
+      doi: "10.3847/1538-4357/acfe06"
+      arxiv: "2304.05202"
+    - year: 2021
+      authors: "Raymond, A., Palumbo, D., Paine, S., Blackburn, L., <strong>Córdova Rosado, R.</strong>, Doeleman, S., et al."
+      title: "Evaluation of New Submillimeter VLBI Sites for the Event Horizon Telescope"
+      venue: "The Astrophysical Journal Supplement Series"
+      volume: "253, 5"
+      doi: "10.3847/1538-3881/abc3c3"
+      arxiv: "2102.05482"
+    - year: 2020
+      authors: "Kim, J.-Y., <strong>et al.</strong>"
+      title: "Event Horizon Telescope imaging of the archetypal blazar 3C 279 at an extreme 20 microarcsecond resolution"
+      venue: "Astronomy & Astrophysics"
+      volume: "640, A69"
+      doi: "10.1051/0004-6361/202037493"
+      arxiv: ""
+    - year: 2019
+      authors: "Event Horizon Telescope Collaboration <strong>et al.</strong>"
+      title: "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole"
+      venue: "The Astrophysical Journal Letters"
+      volume: "875, L1"
+      doi: "10.3847/2041-8213/ab0ec7"
+      arxiv: ""
+    - year: 2019
+      authors: "Event Horizon Telescope Collaboration <strong>et al.</strong>"
+      title: "First M87 Event Horizon Telescope Results. II. Array and Instrumentation"
+      venue: "The Astrophysical Journal Letters"
+      volume: "875, L2"
+      doi: "10.3847/2041-8213/ab0c96"
+      arxiv: ""
+
+- group: "Public-Facing Writing"
+  items:
+    - year: 2026
+      title: "What Science Owes Itself"
+      venue: "arXiv e-prints"
+      url: ""
+      arxiv: "2612.29518"
+    - year: 2023
+      title: "Huye Luna, Luna, Luna"
+      venue: "El Nuevo Día"
+      url: "https://www.elnuevodia.com/opinion/punto-de-vista/huye-luna-luna-luna/"
+      arxiv: ""
+    - year: 2023
+      title: "Homo naledi, seres de la estrella creciente"
+      venue: "El Nuevo Día"
+      url: "https://www.elnuevodia.com/opinion/punto-de-vista/homo-naledi-seres-de-la-estrella-creciente/"
+      arxiv: ""
+    - year: 2023
+      title: "Cuatro minutos: Starship y el inicio de una nueva era de exploración espacial"
+      venue: "El Nuevo Día"
+      url: "https://www.elnuevodia.com/opinion/desde-la-diaspora/cuatro-minutos-starship-y-el-inicio-de-una-nueva-era-de-exploracion-espacial/"
+      arxiv: ""
+    - year: 2022
+      title: "Universos paralelos de dos telescopios boricuas"
+      venue: "El Nuevo Día"
+      url: "https://www.elnuevodia.com/opinion/desde-la-diaspora/universos-paralelos-de-dos-telescopios-boricuas/"
+      arxiv: ""
+    - year: 2022
+      title: "Tierra y memoria"
+      venue: "The Daily Princetonian"
+      url: "https://www.dailyprincetonian.com/article/2022/10/prospect-self-essay-indigenous-peoples-osage-borinquen-middle-waters-princeton"
+      arxiv: ""
+    - year: 2022
+      title: "El telescopio espacial James Webb y el futuro de la astronomía puertorriqueña"
+      venue: "El Nuevo Día"
+      url: "https://www.elnuevodia.com/opinion/desde-la-diaspora/el-telescopio-espacial-james-webb-y-el-futuro-de-la-astronomia-puertorriquena/"
+      arxiv: ""
