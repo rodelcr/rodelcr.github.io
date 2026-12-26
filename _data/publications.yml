@@ -51,6 +51,13 @@
 - group: "Collaborations"
   items:
     - year: 2026
+      authors: "Shajib, A. J., <strong>et al.</strong>"
+      title: "An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens"
+      venue: "arXiv e-prints"
+      volume: ""
+      doi: ""
+      arxiv: "2612.37694"
+    - year: 2026
       authors: "Gottemoller, W., Sahu, N., <strong>Córdova Rosado, R.</strong>, Iwamoto, L., Watson, C., Tran, K.V., et al."
       title: "Most Strong Lensing Deflectors in the AGEL Survey Are in Group and Cluster Environments"
       venue: "The Astronomical Journal"
