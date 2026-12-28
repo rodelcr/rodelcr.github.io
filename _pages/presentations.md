@@ -8,6 +8,12 @@ nav_order: 3
 ---
 Here you can find slides from selected recent presentations I have had the chance to give:
 
+2026/11/14: Meet a Scientist @ Museum of Science, Boston - <a href="https://drive.google.com/file/d/1TqAVq8FCNXIqJgbTDwxFGG91shAF1C8V/view?usp=drive_link">Native American Heritage Month Presentation</a>
+
+2026/08/30: Museum of Science, Boston - Panel: Early Science with the <i>Roman Space Telescope</i>
+
+2025/11/15: Native American Heritage Month Celebration @ Museum of Science, Boston - <a href="https://drive.google.com/file/d/19HRp_pbFUw9FTpXRO-65gRRpBnTwLAbZ/view?usp=drive_link">Black Holes and Dark Matter, a Wahzhazhe Story</a>
+
 2025/01/13: AAS 245th Meeting Oral Presentation - <a href="https://drive.google.com/file/d/16qM211K9-lKMUZbn7htrLWDRkZc0OozP/view?usp=drive_link">Black Hole Growth and Connections to Dark Matter Halos: New insights from Wide-field Cosmological Surveys</a>
 
 2024/11: Explore the Universe @ Museum of Science, Boston - <a href="https://drive.google.com/file/d/16qMyHqs_ogJftyaL5ZN947xiipfiRhQB/view?usp=drive_link">Native American Heritage Month Presentation</a>
